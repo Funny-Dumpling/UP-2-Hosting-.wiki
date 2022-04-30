@@ -1,1 +1,1 @@
-Welcome to the UP-2-Hosting- wiki!
+Репозиторий для учебной практики (UP-2).
